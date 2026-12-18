@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.scholar-browser.json
+*.crdownload
+*.part
+*.before_pdf_status.xlsx
+papers_pdf/
+pdf_download_queue_remaining.html
+failed_pdf_queue_remaining.json

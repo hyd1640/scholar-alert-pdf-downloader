@@ -1,4 +1,4 @@
 interface:
   display_name: "Scholar Alert PDF Downloader"
-  short_description: "黄远东-整理 Scholar 快讯，并用开放访问与登录轮次下载论文 PDF。"
-  default_prompt: "Use $scholar-alert-pdf-downloader to整理 Google Scholar 邮件快讯、生成论文 Excel，先下载 MDPI/arXiv/Copernicus/Preprints 等开放访问 PDF，再按出版商登录轮次循环下载剩余 PDF。"
+  short_description: "黄远东 · 整理 Scholar 快讯、下载论文 PDF，核查缺失并接续下载"
+  default_prompt: "用 $scholar-alert-pdf-downloader 从当前已授权的邮箱整理昨天收到的 Google Scholar 快讯，生成去重 Excel，下载可访问的 PDF 并列出需要我处理的论文。"

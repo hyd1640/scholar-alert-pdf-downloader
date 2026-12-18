@@ -1,0 +1,10 @@
+{
+  "messages": [
+    {
+      "html": "<h3><a href=\"https://arxiv.org/abs/1706.03762\">Attention Is All You Need</a></h3><div>A. Vaswani et al. - NeurIPS, 2017</div><h3><a href=\"https://arxiv.org/abs/1810.04805\">BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</a></h3><div>J. Devlin et al. - NAACL-HLT, 2019</div>"
+    },
+    {
+      "正文": "[Attention Is All You Need](https://arxiv.org/pdf/1706.03762.pdf)\nA. Vaswani et al. - NeurIPS, 2017"
+    }
+  ]
+}

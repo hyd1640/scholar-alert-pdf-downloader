@@ -28,7 +28,7 @@ Use these patterns only for legitimate access. Do not bypass paywalls, login flo
   - Treat as no-login/open-access. If direct HTTP fails, retry through the dedicated Chrome window before adding it to a manual login queue.
 
 - arXiv abstract: `https://arxiv.org/abs/<id>`
-  - PDF candidate: replace `/abs/` with `/pdf/` and append `.pdf` when needed.
+  - Try `/pdf/<id>` first, then the legacy `.pdf` form. Keep version suffixes and remove tracking queries when deriving a new path.
   - Treat as no-login/open-access.
 
 - Preprints pages on `preprints.org`
@@ -59,6 +59,12 @@ Use these patterns only for legitimate access. Do not bypass paywalls, login flo
 - ProQuest often requires interactive pages. Prefer visible download buttons and stop if the page requires account-specific access.
 
 - ResearchGate is not treated as the primary journal source. Do not spend browser automation time on ResearchGate downloads. Keep the row in the workbook and mark it as `失败: 查询正常来源 (ResearchGate is not a journal source)` so the user can search for the normal publisher or journal source.
+
+## Other sources
+
+- Direct PDF links keep the original query string. Derived publisher paths use the article path without its query or fragment.
+- For DOI links and pages without a known route, use `download-public --discover` to try public citation metadata. This does not send cookies or execute page scripts. A landing page without metadata may still require a browser.
+- Retry a missing or incomplete PDF after checking the destination. On HTTP 429, defer the affected publisher. On certificate errors, keep TLS verification enabled.
 
 ## Failure language
 
